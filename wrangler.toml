@@ -1,0 +1,11 @@
+name = "xv-fotos"
+main = "src/index.js"
+compatibility_date = "2026-12-18"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "quince"
